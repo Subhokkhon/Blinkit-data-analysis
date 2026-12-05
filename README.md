@@ -10,7 +10,6 @@
 - [Business Requirement](#-business-requirement)
 - [Dataset Description](#-dataset-description)
 - [Tools & Technologies](#-tools--technologies)
-- [Repository Structure](#-repository-structure)
 - [Data Cleaning](#-data-cleaning)
 - [KPIs](#-kpis)
 - [Analysis Performed](#-analysis-performed)
@@ -32,7 +31,7 @@
 - Goal: understand **sales performance, customer satisfaction and outlet/inventory distribution**, and find areas to optimise.
 - The same business questions are answered with **four tools**, so results can be cross-checked and the tools compared:
   - **Excel** – pivot tables, KPI cards, charts, slicers
-  - **SQL (SQL Server / T-SQL)** – data cleaning and KPI/aggregation queries
+  - **SQL (SQL Server)** – data cleaning and KPI/aggregation queries
   - **Python (Pandas, Matplotlib, Seaborn)** – cleaning, KPIs and visualisation in a Jupyter notebook
   - **Power BI** – interactive, filterable dashboard
 - All four approaches use the same cleaning rules and KPI definitions, so the headline numbers match.
@@ -93,40 +92,11 @@
 ## 🧰 Tools & Technologies
 
 - **Microsoft Excel** – Pivot Tables, Pivot Charts, Slicers, dashboard sheet
-- **SQL Server (T-SQL)** – `UPDATE ... CASE`, aggregations, `PIVOT`, window functions (`SUM() OVER()`), `CAST`, `ISNULL`
+- **SQL Server** – `UPDATE ... CASE`, aggregations, `PIVOT`, window functions (`SUM() OVER()`), `CAST`, `ISNULL`
 - **Python 3** – Pandas, NumPy, Matplotlib, Seaborn (Jupyter / Google Colab)
 - **Power BI Desktop** – data model, DAX measures, interactive visuals, slicers, bookmarks/buttons
 - **PowerPoint** – business requirement documentation
 - **Git & GitHub** – version control
-
----
-
-## 📁 Repository Structure
-
-```
-Blinkit-Data-Analysis/
-│
-├── data/
-│   └── BlinkIT_Grocery_Data.xlsx          # Raw dataset (+ Excel pivot/dashboard sheets)
-│
-├── excel/
-│   └── BlinkIT_Grocery_Data.xlsx          # Excel analysis & dashboard
-│
-├── sql/
-│   └── Query_Doc.docx                     # All SQL queries with explanations
-│
-├── python/
-│   └── Blinkitdataanalysis.ipynb          # Python analysis notebook
-│
-├── powerbi/
-│   ├── blinkit_data_analysis.pbit         # Power BI template
-│   └── blinkit_data_analysis.pdf          # Dashboard export
-│
-├── docs/
-│   └── Blinkit_Analysis.pptx              # Business requirements presentation
-│
-└── README.md
-```
 
 ---
 
@@ -435,11 +405,3 @@ jupyter notebook python/Blinkitdataanalysis.ipynb
 
 ---
 
-## 👤 Author
-
-- **Name:** _Your Name_
-- **LinkedIn:** _your-linkedin-url_
-- **GitHub:** _your-github-url_
-- **Email:** _your-email_
-
-⭐ If you found this project useful, please consider giving the repository a star!
